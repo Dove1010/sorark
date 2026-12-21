@@ -2,9 +2,9 @@
 **/*.rs.bk
 *.pdb
 .DS_Store
-.env
 .idea/
-.vscode/
 .claude/
 .gemini/
 skills/
+config.bat
+node_modules
